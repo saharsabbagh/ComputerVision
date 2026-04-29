@@ -1,0 +1,25 @@
+# Cursor IDE rules and local config
+.cursor/
+
+# Course assignment handouts and local-only assignment artifacts
+Assignment 2.pdf
+Image Categories.xlsx
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+dist/
+.build/
+.npm-cache/
+
+# OS / editor
+.DS_Store
+*.swp
+*.code-workspace
